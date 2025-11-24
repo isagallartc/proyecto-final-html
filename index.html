@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mi primera página web - Proyecto Final</title>
+  <meta name="description" content="Proyecto final del módulo: mi primera página web hecha con HTML y publicada en GitHub Pages.">
+</head>
+<body>
+  <header>
+    <h1>Mi primera página web</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#aprendiendo">Lo que estoy aprendiendo</a></li>
+        <li><a href="#recursos">Recursos recomendados</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>
+        ¡Hola! Soy una estudiante de desarrollo web y este es mi proyecto final del módulo.
+        En esta página estoy poniendo en práctica lo que he aprendido sobre HTML, Git y GitHub Pages.
+      </p>
+      <p>
+        Me interesa aprender a crear sitios web desde cero, organizar bien su contenido y después publicarlos en internet.
+      </p>
+
+      <figure>
+        <img src="https://picsum.photos/400/250" alt="Imagen decorativa para la página web">
+        <figcaption>Imagen de ejemplo usada en mi primer sitio web.</figcaption>
+      </figure>
+    </section>
+
+    <section id="aprendiendo">
+      <h2>Lo que estoy aprendiendo en este módulo</h2>
+      <p>Durante este módulo he aprendido conceptos básicos de desarrollo web como:</p>
+
+      <ul>
+        <li>Qué es HTML y cómo se usa para definir la estructura de una página.</li>
+        <li>Cómo utilizar etiquetas semánticas como <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code> y <code>&lt;footer&gt;</code>.</li>
+        <li>Cómo crear títulos con <code>&lt;h1&gt;</code>, <code>&lt;h2&gt;</code>, etc.</li>
+        <li>Cómo escribir párrafos con la etiqueta <code>&lt;p&gt;</code>.</li>
+        <li>Cómo insertar imágenes con <code>&lt;img&gt;</code>.</li>
+        <li>Cómo crear enlaces con la etiqueta <code>&lt;a&gt;</code>.</li>
+      </ul>
+
+      <p>Más adelante aprenderé a dar estilos con CSS y agregar más interactividad con JavaScript.</p>
+    </section>
+
+    <section id="recursos">
+      <h2>Recursos recomendados</h2>
+      <p>Estos son algunos recursos que me han ayudado a entender mejor HTML:</p>
+
+      <ol>
+        <li>
+          <a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank">
+            Documentación de HTML en MDN Web Docs
+          </a>
+        </li>
+        <li>
+          <a href="https://www.w3schools.com/html/" target="_blank">
+            Tutoriales básicos de HTML en W3Schools
+          </a>
+        </li>
+        <li>
+          <a href="https://www.freecodecamp.org/" target="_blank">
+            Cursos interactivos de programación en freeCodeCamp
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>
+        Si quisieras dejarme un mensaje como si esta fuera una página real, el formulario se vería más o menos así:
+      </p>
+
+      <form>
+        <label for="nombre">Nombre:</label><br>
+        <input id="nombre" name="nombre" type="text" placeholder="Escribe tu nombre aquí" /><br><br>
+
+        <label for="correo">Correo electrónico:</label><br>
+        <input id="correo" name="correo" type="email" placeholder="tucorreo@ejemplo.com" /><br><br>
+
+        <label for="mensaje">Mensaje:</label><br>
+        <textarea id="mensaje" name="mensaje" rows="4" cols="40" placeholder="Escribe tu mensaje aquí"></textarea><br><br>
+
+        <input type="submit" value="Enviar (demostración)" />
+      </form>
+
+      <p>
+        Este formulario es solo una demostración visual para el proyecto, no envía información real todavía.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto final del módulo de introducción al desarrollo web con HTML.</p>
+    <p>Publicado con GitHub Pages.</p>
+  </footer>
+</body>
+</html>
