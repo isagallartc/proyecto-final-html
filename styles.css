@@ -6,14 +6,28 @@ body {
   margin: 0;
   padding: 0;
 }
+/* Herencia en CSS */
+main {
+  color: #222222; /* Todo el texto dentro de <main> hereda este color */
+  font-size: 18px; /* Los párrafos y listas heredan este tamaño */
+  line-height: 1.6;
+}
+
+/* Forzar herencia */
+nav a {
+  color: inherit; /* Hereda el color del elemento padre <nav> */
+}
+
+
 
 /* Header */
 header {
   background-color: #1e88e5;
-  color: white;
-  text-align: center;                       /* text-align */
-  padding: 20px;                            /* padding */
+  color: inherit;
+  text-align: center;
+  padding: 20px;
 }
+
 
 h1 {
   font-size: 2rem;                          /* font-size */
