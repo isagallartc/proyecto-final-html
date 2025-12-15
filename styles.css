@@ -83,3 +83,65 @@ footer {
   background-color: #eeeeee;
   margin-top: 40px;
 }
+.flexbox-demo {
+  margin: 40px auto;
+  padding: 20px;
+  max-width: 900px;
+}
+
+.flex-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  min-height: 200px;
+}
+
+.flex-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 0;
+}
+
+.flex-grow-demo {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+}
+
+.card {
+  padding: 18px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  min-width: 80px;
+  text-align: center;
+}
+
+.chip {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+}
+
+.box {
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+  flex-basis: 120px;
+}
+
+.box-2 {
+  flex-grow: 2;
+}
